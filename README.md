@@ -27,3 +27,7 @@ python -m pip install -r requirements-prework.txt
 2. Complete the work
 3. Push the branch and open a PR from your branch to `main`
 4. Submit the PR URL in TalentLMS
+
+## When to use each
+
+I use a **notebook** when I’m exploring data interactively, iterating quickly, and I want code, notes, and outputs shown together. I use a **script** when I need a repeatable top-to-bottom run, cleaner version control diffs, and code that can be reused or tested more easily.
